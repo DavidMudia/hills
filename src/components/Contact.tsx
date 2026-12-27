@@ -150,6 +150,8 @@ export function Contact({ interest, setInterest }: { interest: string; setIntere
                     <option>Fittings</option>
                     <option>Valves</option>
                     <option>Lubricants</option>
+                    <option>Heavy equipment spare parts</option>
+                    <option>Transformers</option>
                     <option>Other / multiple items</option>
                   </select>
                 </div>

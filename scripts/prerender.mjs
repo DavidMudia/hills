@@ -115,8 +115,19 @@ try {
   html = html.replace('<meta name="seo-build-slot" />', seoTags.join("\n    "));
   await writeFile(indexPath, html);
 
-  const svg = await readFile(path.join(root, "scripts", "brand-card.svg"));
-  const socialImage = new Resvg(svg, { fitTo: { mode: "width", value: 1200 } }).render().asPng();
+  const [svg, logo] = await Promise.all([
+    readFile(path.join(root, "scripts", "brand-card.svg"), "utf8"),
+    readFile(path.join(root, "public", "images", "company-logo.svg")),
+  ]);
+  const logoPng = new Resvg(logo, { fitTo: { mode: "width", value: 900 } }).render().asPng();
+  const socialCard = svg.replace(
+    "HILLS_LOGO_DATA_URI",
+    `data:image/png;base64,${logoPng.toString("base64")}`,
+  );
+  if (socialCard === svg) throw new Error("Could not place the company logo on the social card.");
+  const socialImage = new Resvg(Buffer.from(socialCard), {
+    fitTo: { mode: "width", value: 1200 },
+  }).render().asPng();
   await writeFile(path.join(dist, "og-image.png"), socialImage);
 
   const robots = [

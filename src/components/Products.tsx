@@ -15,8 +15,9 @@ export function Products({ onEnquire }: { onEnquire: (key: string) => void }) {
           </Reveal>
           <Reveal delay={120} className="lg:col-span-5">
             <p className="leading-relaxed text-white/65">
-              Four core categories supplied through our procurement network. Can’t see what you need?
-              Send us the specification — we source related engineering and project materials too.
+              Our sourcing extends beyond these core categories to heavy-equipment spare parts,
+              transformers and other industrial, construction, energy and infrastructure
+              requirements. Share your specifications and we’ll review the request.
             </p>
           </Reveal>
         </div>

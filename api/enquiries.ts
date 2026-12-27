@@ -22,6 +22,8 @@ const categories = new Set([
   "Fittings",
   "Valves",
   "Lubricants",
+  "Heavy equipment spare parts",
+  "Transformers",
   "Other / multiple items",
 ]);
 const rateLimitWindowMs = 10 * 60 * 1000;

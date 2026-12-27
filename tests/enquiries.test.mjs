@@ -114,6 +114,20 @@ test("rejects invalid fields, oversized values, and the spam honeypot", async ()
   assert.equal(spam.statusCode, 400);
 });
 
+test("accepts heavy-equipment spare parts and transformer enquiries", async () => {
+  setProviderConfigured(false);
+  const partsResponse = await submit({
+    ip: "192.0.2.21",
+    body: validPayload({ category: "Heavy equipment spare parts" }),
+  });
+  const transformerResponse = await submit({
+    ip: "192.0.2.22",
+    body: validPayload({ category: "Transformers" }),
+  });
+  assert.equal(partsResponse.statusCode, 503);
+  assert.equal(transformerResponse.statusCode, 503);
+});
+
 test("rejects cross-origin submissions", async () => {
   setProviderConfigured(false);
   const response = await submit({ origin: "https://attacker.example.test" });

@@ -32,7 +32,7 @@ export const divisions = [
   {
     code: "C",
     title: "Industrial Supply & Project Support",
-    text: "Sourcing, specification support, quotations and delivery coordination.",
+    text: "Specification-led sourcing across industrial, construction, energy and infrastructure needs, including heavy-equipment spare parts and transformers.",
   },
 ];
 
@@ -73,6 +73,14 @@ export const products = [
 
 export const services = [
   {
+    title: "Heavy-equipment spare parts sourcing",
+    text: "Sourcing replacement parts for construction, industrial and other heavy equipment, matched to make, model and part references.",
+  },
+  {
+    title: "Transformer supply",
+    text: "Procurement of transformers to specified capacity, voltage, phase and installation requirements.",
+  },
+  {
     title: "Sourcing of specified materials",
     text: "We locate materials to your drawings, datasheets and standards.",
   },
@@ -95,9 +103,9 @@ export const services = [
 ];
 
 export const enquiryChecklist = [
-  ["Product & type", "e.g. gate valve, seamless pipe, hydraulic oil"],
-  ["Size / grade / rating", "NPS or DN, schedule, material grade, pressure class, viscosity"],
-  ["Standard / specification", "ASTM, API, ASME, EN, ISO or project spec"],
+  ["Product & type", "e.g. gate valve, hydraulic oil, equipment spare part, transformer"],
+  ["Size / grade / rating", "Pipe size, material grade, equipment make/model, part number, transformer rating"],
+  ["Standard / specification", "Applicable standards, datasheets, equipment details or project spec"],
   ["Quantity & unit", "Pieces, metres, tonnes, drums or litres"],
   ["Delivery location & date", "Site or port, and required-by date"],
   ["Documents required", "Datasheets, material test certificates, drawings"],

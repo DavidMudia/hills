@@ -39,7 +39,7 @@ const phoneLink = phone.replace(/[^\d+*#,;]/g, "");
 export const company = {
   name: clean(import.meta.env.VITE_COMPANY_NAME) || "HILLS Trading and Co.",
   description:
-    "Engineering procurement and industrial supply for piping materials, valves and lubricants, with sourcing and delivery coordination for project requirements.",
+    "Engineering procurement and industrial supply, including piping materials, valves, lubricants, heavy-equipment spare parts and transformers. HILLS sources to specification and supports a broad range of project requirements.",
   rawSiteUrl,
   websiteUrl: normalizeSiteUrl(rawSiteUrl),
   email: emailIsValid ? email : "",

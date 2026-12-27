@@ -39,8 +39,9 @@ export function Hero() {
           Powering industry through <span className="text-brand-orange">reliable supply.</span>
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/80">
-          Engineering procurement and industrial lubricant solutions designed to support demanding
-          operations.
+          Specification-led industrial supply, including piping materials, lubricants,
+          heavy-equipment spare parts and transformers — with sourcing support for wider project
+          requirements.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <a

@@ -18,13 +18,14 @@ export function About() {
           <Reveal delay={120}>
             <p className="mt-8 text-lg leading-relaxed text-white/80">
               HILLS Trading and Co. is an engineering procurement and industrial supply company. We
-              are not a manufacturer — we are the dependable sourcing partner that sits between your
-              specification and the supply chain.
+              are not a manufacturer — we are a sourcing partner for piping materials, industrial
+              lubricants, heavy-equipment spare parts, transformers and other project requirements.
             </p>
             <p className="mt-5 leading-relaxed text-white/65">
               Like the mountains in our mark, we are built for stability and for demanding
               conditions. Procurement managers, engineers, contractors and project owners rely on us
-              to identify the right materials, quote them clearly and coordinate supply to site.
+              to identify suitable products to specification, quote them clearly and coordinate
+              supply to site across a broad range of industrial and infrastructure needs.
             </p>
           </Reveal>
 

@@ -19,6 +19,10 @@ assert.ok(description && description.length >= 50, "descriptive meta description
 assert.ok(html.includes('<div id="root"><'), "React content must be pre-rendered into the initial HTML");
 assert.equal(headingTags.filter((level) => level === 1).length, 1, "page must have exactly one H1");
 assert.ok(html.includes("Powering industry through"), "hero content must be available without client-side rendering");
+assert.ok(
+  html.includes('src="/images/company-logo.svg"'),
+  "the supplied company logo must be included in the pre-rendered page",
+);
 assert.ok(!html.includes("seo-build-slot"), "SEO build marker must be removed");
 assert.ok(robots.includes("User-agent: *") && robots.includes("Allow: /"), "robots.txt must allow page crawling");
 assert.ok(robots.includes("Disallow: /api/"), "robots.txt must exclude the API endpoint");

@@ -15,7 +15,8 @@ export function Support() {
               </h2>
               <p className="mt-6 max-w-xl leading-relaxed text-charcoal/80">
                 From the first enquiry to delivery coordination, our team handles the sourcing work
-                so your engineers and buyers can focus on the project.
+                so your engineers and buyers can focus on the project. This includes heavy-equipment
+                spare parts, transformers and other specification-led supply needs.
               </p>
             </Reveal>
 

@@ -18,8 +18,9 @@ export function Footer() {
         <div className="md:col-span-5">
           <Logo size="lg" />
           <p className="mt-8 max-w-sm text-sm leading-relaxed">
-            Engineering procurement and industrial supply. A dependable sourcing partner for piping
-            materials, valves and lubricants.
+            Engineering procurement and industrial supply, including piping materials, lubricants,
+            heavy-equipment spare parts and transformers — with sourcing support for wider project
+            requirements.
           </p>
         </div>
 
@@ -39,15 +40,20 @@ export function Footer() {
         <div className="md:col-span-2">
           <h2 className="text-xs font-bold uppercase tracking-[0.24em] text-white">Supply</h2>
           <ul className="mt-5 space-y-3 text-sm">
-            {["Steel Pipes", "Fittings & Flanges", "Industrial Valves", "Lubricants & Oils"].map(
-              (t) => (
-                <li key={t}>
-                  <a href="#products" className="transition-colors hover:text-brand-orange">
-                    {t}
-                  </a>
-                </li>
-              ),
-            )}
+            {[
+              { label: "Steel Pipes", href: "#products" },
+              { label: "Fittings & Flanges", href: "#products" },
+              { label: "Industrial Valves", href: "#products" },
+              { label: "Lubricants & Oils", href: "#products" },
+              { label: "Heavy-equipment spare parts", href: "#support" },
+              { label: "Transformers", href: "#support" },
+            ].map(({ label, href }) => (
+              <li key={label}>
+                <a href={href} className="transition-colors hover:text-brand-orange">
+                  {label}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
 
